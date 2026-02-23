@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Environments
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code / IDEs
+.vscode/
+.idea/
+*.swp
+
+# macOS
+.DS_Store
+
+# --- Project Specific ---
+
+# Ignore large datasets
+dataset/*.csv
+
+# Ignore compiled models and transformers
+models/*.joblib
+models/*.pkl
+
+# Ignore outputs (metrics and plots)
+# Note: If you want to commit your final plots for the report, 
+# you can comment this out or use 'git add -f'
+outputs/metrics.json
+outputs/metrics_table.csv
+outputs/plots/*.png
+
+# Ignore instructions/temporary files
+instructions/
+*.log
+
+# Ignore report folder
+report/
+
+# Ignore documentation files
+README.md
+report_outline.md
+
+# Ignore requirements
+requirements.txt
+
+# Ignore scraper script
+scrape.py
